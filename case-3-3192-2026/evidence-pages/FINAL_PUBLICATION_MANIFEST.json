@@ -1,0 +1,58 @@
+{
+  "case_number": "3-3192/2026",
+  "court": "Judecătoria Chișinău, sediul Rîșcani",
+  "intake_stamp": "06/1-1-29469",
+  "intake_date": "2026-12-21",
+  "judge": "Holban",
+  "generated_at": "2026-12-21T16:31:55.395649+00:00",
+  "commits": {
+    "private_source": "ae5bcc540f5560758369f0f88f0e9084de3ca0d4",
+    "local_integration": "f786b1c17",
+    "public_snapshot": "3c78b08dfbc59697a00ad132b101ce736cf6b13e"
+  },
+  "urls": {
+    "case_target": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/portfolio-case-macheret-3-3192-2026-ro.html",
+    "apostille_portal": "https://arhiv1973b.github.io/apostille-archive-english/"
+  },
+  "visual_check_status": "VISUAL_CHECK_CONFIRMED_SELECTIVE",
+  "counters": {
+    "MULTI_PAGE": 159,
+    "SINGLE_PAGE": 63,
+    "MEDICAL": 1,
+    "NON_PDF_OR_INVALID": 19,
+    "TOTAL": 242
+  },
+  "reference_pdfs": {
+    "RO": {
+      "filename": "PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf",
+      "size_bytes": 6494195,
+      "sha256": "b4811b0c3243b60899e551255ad55fcc90db47ad212501387c1e677343d82003",
+      "blob": "5c833ef3d66b1c33a77da9d8e6304230a5a34ace"
+    },
+    "RU": {
+      "filename": "PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf",
+      "size_bytes": 6508683,
+      "sha256": "5e9dca002545b74e226e8fb7f8fb996e405b11e153a33f04d6d3e5edcf84744d",
+      "blob": "90987776d4b6cd1d9edede5517eab47ed3ab4dfc"
+    }
+  },
+  "publication_risks": {
+    "local_hrefs_total": 718,
+    "hrefs_existing_local": 716,
+    "hrefs_risk_404_on_pages": 0,
+    "risk_top_folders": [],
+    "remediated_broken_links": [
+      {
+        "file": "doc_780bc617c6.html",
+        "original_href": "../isolated_vault/Tehnologice A©TOR_KEY=_# [⚖ A©tor Declaration]_.pdf#page=2",
+        "status": "REDIRECTED_TO_PORTAL_NOT_FOUND_LOCAL"
+      },
+      {
+        "file": "doc_780bc617c6.html",
+        "original_href": "../isolated_vault/Tehnologice A©TOR_KEY=_# [⚖ A©tor Declaration]_.pdf",
+        "status": "REDIRECTED_TO_PORTAL_NOT_FOUND_LOCAL"
+      }
+    ]
+  },
+  "updated_at": "2026-12-21T16:40:53.014909+00:00"
+}

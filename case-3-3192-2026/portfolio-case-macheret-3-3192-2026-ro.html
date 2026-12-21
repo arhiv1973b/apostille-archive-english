@@ -1,194 +1,189 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CASE 3-3192/2026 — Court Filing & Evidence Portfolio (RO & RU)</title>
-<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { background: linear-gradient(135deg, #0a0e1a 0%, #1a0f2e 100%); color: #c0d8ec; font-family: 'Share Tech Mono', monospace, sans-serif; line-height: 1.6; min-height: 100vh; }
-.container { max-width: 1040px; margin: 0 auto; padding: 24px 16px 60px; }
-header { border-bottom: 3px solid #cc1133; padding-bottom: 16px; margin-bottom: 24px; }
-h1 { font-size: 1.7em; color: #cc1133; margin-bottom: 6px; }
-.subtitle { color: #8ab0cc; font-size: 0.92em; }
-section { background: rgba(6, 15, 26, 0.55); border-left: 5px solid #cc1133; border-radius: 4px; padding: 18px 20px; margin-bottom: 22px; }
-h2 { color: #cc1133; font-size: 1.15em; margin-bottom: 12px; border-bottom: 1px solid rgba(204,17,51,0.4); padding-bottom: 6px; }
-.meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; font-size: 0.88em; }
-.meta-item { background: rgba(204,17,51,0.08); padding: 10px 12px; border-radius: 3px; word-break: break-all; }
-.meta-item strong { color: #00b8e8; display: block; margin-bottom: 3px; }
-.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; position: sticky; top: 0; z-index: 20; background: #0d1222; padding: 10px; border: 1px solid #cc1133; border-radius: 4px; }
-button, a.btn { background: #162238; color: #c0d8ec; border: 1px solid #00b8e8; padding: 8px 12px; border-radius: 3px; font-family: inherit; font-size: 0.88em; cursor: pointer; text-decoration: none; }
-button.active { background: #cc1133; border-color: #cc1133; color: #fff; font-weight: bold; }
-button:hover, a.btn:hover { background: #1f3352; }
-select { background: #0a0e1a; color: #c0d8ec; border: 1px solid #8ab0cc; padding: 7px 8px; border-radius: 3px; font-family: inherit; font-size: 0.86em; }
-.viewer { display: none; }
-.viewer.active { display: block; }
-.page-card { margin-bottom: 22px; background: #111827; border: 1px solid #2b3f5c; border-radius: 4px; overflow: hidden; }
-.page-label { background: #182338; color: #8ab0cc; font-size: 0.85em; padding: 7px 12px; border-bottom: 1px solid #2b3f5c; }
-.page-card img { display: block; width: 100%; height: auto; background: #ffffff; }
-.note { font-size: 0.86em; color: #b8cde0; }
-.access { margin-top: 10px; color: #ff6666; font-size: 0.86em; }
-footer { margin-top: 28px; text-align: center; font-size: 0.82em; color: #6e8fa8; }
-@media print {
-  body { background: #fff !important; color: #000 !important; }
-  .controls, footer { display: none !important; }
-  section { background: #fff !important; border-left: 3px solid #000 !important; }
-  .page-card { break-inside: avoid; border: 1px solid #ccc; }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO CASE-MACHERET-1997-2026 (CASE 3-3192/2026) | EVIDENCE PORTAL</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: linear-gradient(135deg, #0a0e1a 0%, #1a0f2e 100%); color: #c0d8ec; font-family: 'Share Tech Mono', monospace, sans-serif; line-height: 1.8; min-height: 100vh; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+        header { border-bottom: 3px solid #cc1133; margin-bottom: 40px; padding-bottom: 20px; }
+        h1 { font-size: 2.2em; color: #cc1133; margin-bottom: 10px; }
+        .breadcrumb { font-size: 0.9em; color: #8ab0cc; }
+        .breadcrumb a { color: #00b8e8; text-decoration: none; }
+        section { margin-bottom: 40px; background: rgba(6, 15, 26, 0.4); padding: 30px; border-left: 5px solid #cc1133; border-radius: 4px; }
+        h2 { font-size: 1.6em; color: #cc1133; margin-bottom: 20px; border-bottom: 2px solid #cc1133; padding-bottom: 10px; }
+        .fact-meta { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; background: rgba(204, 17, 51, 0.1); padding: 20px; border-radius: 4px; margin-bottom: 30px; }
+        .meta-item { border-left: 3px solid #00b8e8; padding-left: 15px; }
+        .meta-label { color: #8ab0cc; font-size: 0.9em; text-transform: uppercase; }
+        .meta-value { color: #cc1133; font-size: 1.1em; font-weight: bold; }
+        .evidence-box { background: rgba(0, 184, 232, 0.05); border: 2px solid #00b8e8; border-radius: 6px; padding: 20px; margin: 20px 0; }
+        .evidence-box h3 { color: #00b8e8; margin-bottom: 15px; }
+        .evidence-item { margin: 12px 0; padding-left: 20px; border-left: 2px solid #00d870; word-break: break-all; }
+        .document-link { display: inline-block; padding: 10px 16px; background: rgba(0, 184, 232, 0.1); border: 1px solid #00b8e8; color: #00b8e8; text-decoration: none; border-radius: 4px; font-size: 0.85em; margin: 10px 5px 10px 0; word-break: break-all; }
+        .document-link:hover { background: rgba(0, 184, 232, 0.2); }
+        .back-button { display: inline-block; background: transparent; border: 2px solid #00b8e8; color: #00b8e8; padding: 12px 20px; border-radius: 4px; text-decoration: none; margin-bottom: 30px; }
+        .conflict-box { background: rgba(255, 85, 85, 0.08); border: 2px solid #ff5555; border-radius: 6px; padding: 20px; margin: 20px 0; }
+        .conflict-box h3 { color: #ff5555; margin-bottom: 15px; }
+        .viewer-controls { margin-bottom: 15px; display: flex; gap: 10px; flex-wrap: wrap; }
+        .viewer-btn { background: rgba(0, 184, 232, 0.2); border: 1px solid #00b8e8; color: #00b8e8; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-family: 'Share Tech Mono', monospace; font-size: 0.9em; }
+        .viewer-btn.active { background: #00b8e8; color: #0a0e1a; font-weight: bold; }
+        .preview-img { width: 100%; height: auto; border: 1px solid #8ab0cc; background: #fff; border-radius: 4px; margin: 15px 0; }
+        footer { margin-top: 60px; border-top: 1px solid #0c2e4a; padding-top: 30px; text-align: center; color: #3a6080; font-size: 0.85em; }
+        
+        @media print {
+            body { background: #ffffff !important; color: #000000 !important; }
+            section { background: #f9f9f9 !important; border-left: 5px solid #333333 !important; break-inside: avoid; }
+            .back-button, footer, .viewer-controls { display: none !important; }
+            .document-link { color: #0000ee !important; border: 1px solid #333; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- Portal OpenGraph metadata -->
+    <meta name="description" content="Portfolio Case Macheret 1997-2026 - Court Stamped Filing 3-3192/2026">
+    <meta property="og:title" content="Portfolio Case Macheret — Case 3-3192/2026">
+    <meta property="og:description" content="Court-stamped filing and evidence snapshots (RU & RO)">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://arhiv1973b.github.io/apostille-archive-english/">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- End Portal OpenGraph metadata -->
 </head>
 <body>
-<div class="container">
-  <header>
-    <h1>CASE 3-3192/2026 — Judecătoria Chișinău, sediul Rîșcani</h1>
-    <div class="subtitle">Intake Stamp: 06/1-1-29469 (21.12.2026) · Judge: Holban · Complete Court Portfolios (RO &amp; RU, 36 pages each)</div>
-  </header>
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="https://arhiv1973b.github.io/apostille-archive-english/">← EVIDENCE PORTAL</a> / PORTFOLIO CASE-MACHERET 1997-2026
+        </div>
+        <header>
+            <h1>⚖️ PORTFOLIO CASE-MACHERET-1997-2026 (CASE 3-3192/2026)</h1>
+            <p>Court-Stamped Filing & Evidence Snapshots (Commit: ae5bcc540)</p>
+        </header>
+        <a href="https://arhiv1973b.github.io/apostille-archive-english/" class="back-button">← Back to Portal</a>
 
-  <section>
-    <h2>INTEGRITY &amp; SHA-256 VERIFICATION</h2>
-    <div class="meta-grid">
-      <div class="meta-item">
-        <strong>RO PDF (36 pages, 6,494,195 bytes)</strong>
-        PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf<br>
-        SHA-256: b4811b0c3243b60899e551255ad55fcc90db47ad212501387c1e677343d82003
-      </div>
-      <div class="meta-item">
-        <strong>RU PDF (36 pages, 6,508,683 bytes)</strong>
-        PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf<br>
-        SHA-256: 5e9dca002545b74e226e8fb7f8fb996e405b11e153a33f04d6d3e5edcf84744d
-      </div>
+        <!-- Backlink Strip for Case 3-3192/2026 Portfolio Integration -->
+        <div style="margin: 25px 0; padding: 15px; background: rgba(0, 184, 232, 0.08); border: 1px solid #00b8e8; border-radius: 6px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+            <span style="color: #00b8e8; font-weight: bold;">⚖️ Evidence & Verification Hub:</span>
+            <a href="./evidence-pages/index.html" target="_blank" style="padding: 8px 14px; background: #00b8e8; color: #0a0e1a; text-decoration: none; border-radius: 4px; font-weight: bold; font-family: 'Share Tech Mono', monospace; font-size: 0.9em;">🗂️ Evidence Registry (242 Files)</a>
+            <a href="https://arhiv1973b.github.io/apostille-archive-english/" target="_blank" style="padding: 8px 14px; background: rgba(0, 184, 232, 0.2); border: 1px solid #00b8e8; color: #00b8e8; text-decoration: none; border-radius: 4px; font-family: 'Share Tech Mono', monospace; font-size: 0.9em;">🌐 Apostille Archive Portal</a>
+        </div>
+
+        <section>
+            <h2>📋 FILING PROFILE / DOSARUL</h2>
+            <div class="fact-meta">
+                <div class="meta-item">
+                    <div class="meta-label">🏛️ INSTANȚA / COURT</div>
+                    <div class="meta-value">Judecătoria Chișinău, sediul Rîșcani</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">🔖 NR. DOSAR / CASE NO.</div>
+                    <div class="meta-value">3-3192/2026</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">📥 NUMĂR DE INTRARE / INTAKE</div>
+                    <div class="meta-value">06/1-1-29469 (21.12.2026)</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">⚖️ JUDECĂTOR / JUDGE</div>
+                    <div class="meta-value">Holban</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>👁️ VISUAL VERIFICATION: COURT STAMP & SIGNATURE</h2>
+            <p>Direct pre-rendered previews of key pages containing the court intake stamp (06/1-1-29469) and the applicant's signature:</p>
+            
+            <div style="margin-top: 20px;">
+                <h3 style="color: #00b8e8; margin-bottom: 10px;">📄 Page 1: Title & Filing Header</h3>
+                <img src="./preview-ro-page-1.png" alt="Preview RO Page 1" class="preview-img">
+            </div>
+
+            <div style="margin-top: 20px;">
+                <h3 style="color: #00b8e8; margin-bottom: 10px;">📄 Page 35: Court Registration Stamp (Judecătoria Chișinău, sediul Rîșcani)</h3>
+                <img src="./preview-ro-page-35.png" alt="Preview RO Page 35" class="preview-img">
+            </div>
+
+            <div style="margin-top: 20px;">
+                <h3 style="color: #00b8e8; margin-bottom: 10px;">📄 Page 36: Applicant Signature & Conclusion</h3>
+                <img src="./preview-ro-page-36.png" alt="Preview RO Page 36" class="preview-img">
+            </div>
+        </section>
+
+        <section>
+            <h2>📖 INLINE DOCUMENT VIEWER</h2>
+            <p>Direct browser viewing of the complete 36-page portfolios:</p>
+            
+            <div class="viewer-controls" style="margin-top: 20px;">
+                <button class="viewer-btn active" onclick="switchPdf('./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf#view=FitH', this)">🇷🇴 RO Version (36 pages)</button>
+                <button class="viewer-btn" onclick="switchPdf('./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf#view=FitH', this)">🇷🇺 RU Version (36 pages)</button>
+                <a id="fullscreenLink" href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" target="_blank" class="viewer-btn" style="text-decoration: none; display: inline-block;">Open Fullscreen ↗</a>
+            </div>
+
+            <iframe id="pdfViewer" src="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf#view=FitH" style="width:100%; height:85vh; border:1px solid #cc1133; background:#fff; border-radius: 4px;" title="Case 3-3192/2026 PDF"></iframe>
+            
+            <script>
+                function switchPdf(pdfUrl, btn) {
+                    document.getElementById('pdfViewer').src = pdfUrl;
+                    document.getElementById('fullscreenLink').href = pdfUrl.split('#')[0];
+                    document.querySelectorAll('.viewer-btn').forEach(b => {
+                        if(b.tagName === 'BUTTON') b.classList.remove('active');
+                    });
+                    if(btn) btn.classList.add('active');
+                }
+            </script>
+        </section>
+
+        <section>
+            <h2>📄 VERIFIED DIGITAL SNAPSHOTS & DIRECT DOWNLOADS</h2>
+            <div class="evidence-box">
+                <h3>🇷🇴 Versiunea în limba română (RO) - VERIFIED</h3>
+                <div class="evidence-item"><strong>File:</strong> PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf</div>
+                <div class="evidence-item"><strong>Pages:</strong> 36 pages</div>
+                <div class="evidence-item"><strong>Size:</strong> 6,494,195 bytes</div>
+                <div class="evidence-item"><strong>SHA-256:</strong> b4811b0c3243b60899e551255ad55fcc90db47ad212501387c1e677343d82003</div>
+                <a href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" class="document-link" target="_blank">Download RO PDF Directly</a>
+                <a href="https://github.com/arhiv1973b/apostille-archive-english/blob/3c78b08dfbc59697a00ad132b101ce736cf6b13e/case-3-3192-2026/PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" class="document-link" target="_blank">GitHub Source Ref (ae5bcc540)</a>
+            </div>
+
+            <div class="evidence-box">
+                <h3>🇷🇺 Версия на русском языке (RU) - VERIFIED</h3>
+                <div class="evidence-item"><strong>File:</strong> PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf</div>
+                <div class="evidence-item"><strong>Pages:</strong> 36 pages</div>
+                <div class="evidence-item"><strong>Size:</strong> 6,508,683 bytes</div>
+                <div class="evidence-item"><strong>SHA-256:</strong> 5e9dca002545b74e226e8fb7f8fb996e405b11e153a33f04d6d3e5edcf84744d</div>
+                <a href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf" class="document-link" target="_blank">Download RU PDF Directly</a>
+                <a href="https://github.com/arhiv1973b/apostille-archive-english/blob/3c78b08dfbc59697a00ad132b101ce736cf6b13e/case-3-3192-2026/PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf" class="document-link" target="_blank">GitHub Source Ref (ae5bcc540)</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>⚠️ VERSION DISAMBIGUATION / КОЛЛИЗИЯ ВЕРСИЙ (CONFLICTING)</h2>
+            <div class="conflict-box">
+                <h3>Notice on Identical Filename Collisions in arhiv240@gmail.com</h3>
+                <p>Under the identical filename <code>PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf</code>, two distinct versions exist across mailbox archives:</p>
+                <div class="evidence-item" style="border-left-color: #ff5555; margin-top: 10px;">
+                    <strong>1. Outdated / Pre-filing (CONFLICTING / SUPERSEDED):</strong><br>
+                    Email: "Reabilitation audit" (20.12.2026 23:39 Chisinau time) → <code>jrc@justice.md</code> (CC: <code>proc-gen@procuratura.md</code>, <code>mail@sfs.md</code>)<br>
+                    Metrics: 34 pages, 4,766,330 bytes, SHA-256: <code>fdabdb82fb077a3a191f03c6c33299d492a832d95aceede97ba8a7654d05572c</code>
+                </div>
+                <div class="evidence-item" style="border-left-color: #00d870; margin-top: 10px;">
+                    <strong>2. Reference / Court-Stamped (VERIFIED / COMMIT ae5bcc540):</strong><br>
+                    Emails: 21.12.2026 (11:59 and 12:34 Chisinau time) & Commit <code>ae5bcc540</code><br>
+                    Metrics: 36 pages, 6,494,195 bytes (+1,727,865 bytes / +2 pages), SHA-256: <code>b4811b0c3243b60899e551255ad55fcc90db47ad212501387c1e677343d82003</code>
+                </div>
+                <p style="margin-top: 15px;"><strong>Conclusion:</strong> For all official verifications, legal references, and external audits, <strong>strictly the 36-page reference version at commit <code>ae5bcc540</code></strong> is authoritative.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>🔗 LEGAL PERIMETER & NOTICE</h2>
+            <p>Protected under Universal Declaration of Human Rights (1948) Art. 5, 8; Constitution of the Republic of Moldova Art. 4, 20, 54; Peremptory norms of general international law (<i>jus cogens</i>) and obligations erga omnes.</p>
+            <p style="margin-top: 15px; color: #ff5555;"><strong>ACCESS STATUS:</strong> PUBLIC READ-ONLY MIRROR (court verification; source repo <code>arhiv1973b/ACTOR_DEV_ENV</code> remains PRIVATE). Infrastructure GitHub Actions runs (<code>startup_failure</code>, Runs <code>50774985484</code> for <code>ae5bcc540</code> and <code>50781336255</code> for <code>00c18783a</code>, 0.0s, No jobs were run) are isolated and do not affect commit integrity or PDF availability.</p>
+        </section>
+
+        <footer>
+            <p>CASE-MACHERET-1997-2026 | A©tor Protected Archive | Commit: ae5bcc540 / 00c18783a / ffe0d0e</p>
+        </footer>
     </div>
-    <p class="access"><strong>ACCESS STATUS:</strong> PUBLIC READ-ONLY MIRROR (court verification; source repo <code>arhiv1973b/ACTOR_DEV_ENV</code> remains PRIVATE). All 36 pages of both editions are rendered directly below without external GitHub repository navigation.</p>
-  </section>
-
-  <div class="controls">
-    <button id="btn-ro" class="active" onclick="switchLang('ro')">RO Edition (36 pages)</button>
-    <button id="btn-ru" onclick="switchLang('ru')">RU Edition (36 pages)</button>
-    <select id="jump-select" onchange="jumpTo(this.value)">
-      <option value="">Jump to key page...</option>
-      <option value="01">p. 1 — Court Stamp 06/1-1-29469</option>
-      <option value="06">p. 6 — Manual Signature (Macheret)</option>
-      <option value="13">p. 13 — FinComBank Tax Receipt</option>
-      <option value="15">p. 15 — ASP ID EC 0079904</option>
-      <option value="17">p. 17 — MAI Preliminary Claim M-3808/26</option>
-      <option value="20">p. 20 — STI MAI Response (MoldSign)</option>
-      <option value="22">p. 22 — Penitenciarul 15 Cricova Letter</option>
-      <option value="23">p. 23 — Penitenciarul 15 Cricova Cert</option>
-      <option value="25">p. 25 — CNDDCM Certificate</option>
-      <option value="27">p. 27 — CJMD-23-090634 (p. 1)</option>
-      <option value="29">p. 29 — CJAD-23-173899</option>
-      <option value="30">p. 30 — QIWI-M Receipt</option>
-      <option value="32">p. 32 — IFR USM Opinion nr. 269</option>
-      <option value="35">p. 35 — Annex 10 Chronology</option>
-      <option value="36">p. 36 — Annex 11 (NOT_FOUND)</option>
-    </select>
-    <a class="btn" href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" target="_blank">Direct RO PDF</a>
-    <a class="btn" href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf" target="_blank">Direct RU PDF</a>
-  </div>
-
-  <div id="viewer-ro" class="viewer active">
-    <div class="page-card" id="ro-p01"><div class="page-label">RO · Page 1 / 36 — COURT STAMP 06/1-1-29469 (21.12.2026) / 3-3192/2026 / Holban</div><img src="./pages/ro/page-01.jpg" alt="RO Page 1" loading="eager"></div>
-<div class="page-card" id="ro-p02"><div class="page-label">RO · Page 2 / 36</div><img src="./pages/ro/page-02.jpg" alt="RO Page 2" loading="lazy"></div>
-<div class="page-card" id="ro-p03"><div class="page-label">RO · Page 3 / 36</div><img src="./pages/ro/page-03.jpg" alt="RO Page 3" loading="lazy"></div>
-<div class="page-card" id="ro-p04"><div class="page-label">RO · Page 4 / 36</div><img src="./pages/ro/page-04.jpg" alt="RO Page 4" loading="lazy"></div>
-<div class="page-card" id="ro-p05"><div class="page-label">RO · Page 5 / 36</div><img src="./pages/ro/page-05.jpg" alt="RO Page 5" loading="lazy"></div>
-<div class="page-card" id="ro-p06"><div class="page-label">RO · Page 6 / 36 — MANUAL SIGNATURE (Alexei Artur MACHERET)</div><img src="./pages/ro/page-06.jpg" alt="RO Page 6" loading="eager"></div>
-<div class="page-card" id="ro-p07"><div class="page-label">RO · Page 7 / 36</div><img src="./pages/ro/page-07.jpg" alt="RO Page 7" loading="lazy"></div>
-<div class="page-card" id="ro-p08"><div class="page-label">RO · Page 8 / 36</div><img src="./pages/ro/page-08.jpg" alt="RO Page 8" loading="lazy"></div>
-<div class="page-card" id="ro-p09"><div class="page-label">RO · Page 9 / 36</div><img src="./pages/ro/page-09.jpg" alt="RO Page 9" loading="lazy"></div>
-<div class="page-card" id="ro-p10"><div class="page-label">RO · Page 10 / 36</div><img src="./pages/ro/page-10.jpg" alt="RO Page 10" loading="lazy"></div>
-<div class="page-card" id="ro-p11"><div class="page-label">RO · Page 11 / 36</div><img src="./pages/ro/page-11.jpg" alt="RO Page 11" loading="lazy"></div>
-<div class="page-card" id="ro-p12"><div class="page-label">RO · Page 12 / 36</div><img src="./pages/ro/page-12.jpg" alt="RO Page 12" loading="lazy"></div>
-<div class="page-card" id="ro-p13"><div class="page-label">RO · Page 13 / 36</div><img src="./pages/ro/page-13.jpg" alt="RO Page 13" loading="lazy"></div>
-<div class="page-card" id="ro-p14"><div class="page-label">RO · Page 14 / 36</div><img src="./pages/ro/page-14.jpg" alt="RO Page 14" loading="lazy"></div>
-<div class="page-card" id="ro-p15"><div class="page-label">RO · Page 15 / 36</div><img src="./pages/ro/page-15.jpg" alt="RO Page 15" loading="lazy"></div>
-<div class="page-card" id="ro-p16"><div class="page-label">RO · Page 16 / 36</div><img src="./pages/ro/page-16.jpg" alt="RO Page 16" loading="lazy"></div>
-<div class="page-card" id="ro-p17"><div class="page-label">RO · Page 17 / 36</div><img src="./pages/ro/page-17.jpg" alt="RO Page 17" loading="lazy"></div>
-<div class="page-card" id="ro-p18"><div class="page-label">RO · Page 18 / 36</div><img src="./pages/ro/page-18.jpg" alt="RO Page 18" loading="lazy"></div>
-<div class="page-card" id="ro-p19"><div class="page-label">RO · Page 19 / 36</div><img src="./pages/ro/page-19.jpg" alt="RO Page 19" loading="lazy"></div>
-<div class="page-card" id="ro-p20"><div class="page-label">RO · Page 20 / 36</div><img src="./pages/ro/page-20.jpg" alt="RO Page 20" loading="lazy"></div>
-<div class="page-card" id="ro-p21"><div class="page-label">RO · Page 21 / 36</div><img src="./pages/ro/page-21.jpg" alt="RO Page 21" loading="lazy"></div>
-<div class="page-card" id="ro-p22"><div class="page-label">RO · Page 22 / 36</div><img src="./pages/ro/page-22.jpg" alt="RO Page 22" loading="lazy"></div>
-<div class="page-card" id="ro-p23"><div class="page-label">RO · Page 23 / 36</div><img src="./pages/ro/page-23.jpg" alt="RO Page 23" loading="lazy"></div>
-<div class="page-card" id="ro-p24"><div class="page-label">RO · Page 24 / 36</div><img src="./pages/ro/page-24.jpg" alt="RO Page 24" loading="lazy"></div>
-<div class="page-card" id="ro-p25"><div class="page-label">RO · Page 25 / 36</div><img src="./pages/ro/page-25.jpg" alt="RO Page 25" loading="lazy"></div>
-<div class="page-card" id="ro-p26"><div class="page-label">RO · Page 26 / 36</div><img src="./pages/ro/page-26.jpg" alt="RO Page 26" loading="lazy"></div>
-<div class="page-card" id="ro-p27"><div class="page-label">RO · Page 27 / 36</div><img src="./pages/ro/page-27.jpg" alt="RO Page 27" loading="lazy"></div>
-<div class="page-card" id="ro-p28"><div class="page-label">RO · Page 28 / 36</div><img src="./pages/ro/page-28.jpg" alt="RO Page 28" loading="lazy"></div>
-<div class="page-card" id="ro-p29"><div class="page-label">RO · Page 29 / 36</div><img src="./pages/ro/page-29.jpg" alt="RO Page 29" loading="lazy"></div>
-<div class="page-card" id="ro-p30"><div class="page-label">RO · Page 30 / 36</div><img src="./pages/ro/page-30.jpg" alt="RO Page 30" loading="lazy"></div>
-<div class="page-card" id="ro-p31"><div class="page-label">RO · Page 31 / 36</div><img src="./pages/ro/page-31.jpg" alt="RO Page 31" loading="lazy"></div>
-<div class="page-card" id="ro-p32"><div class="page-label">RO · Page 32 / 36</div><img src="./pages/ro/page-32.jpg" alt="RO Page 32" loading="lazy"></div>
-<div class="page-card" id="ro-p33"><div class="page-label">RO · Page 33 / 36</div><img src="./pages/ro/page-33.jpg" alt="RO Page 33" loading="lazy"></div>
-<div class="page-card" id="ro-p34"><div class="page-label">RO · Page 34 / 36</div><img src="./pages/ro/page-34.jpg" alt="RO Page 34" loading="lazy"></div>
-<div class="page-card" id="ro-p35"><div class="page-label">RO · Page 35 / 36</div><img src="./pages/ro/page-35.jpg" alt="RO Page 35" loading="lazy"></div>
-<div class="page-card" id="ro-p36"><div class="page-label">RO · Page 36 / 36</div><img src="./pages/ro/page-36.jpg" alt="RO Page 36" loading="lazy"></div>
-  </div>
-  <div id="viewer-ru" class="viewer">
-    <div class="page-card" id="ru-p01"><div class="page-label">RU · Page 1 / 36 — COURT STAMP 06/1-1-29469 (21.12.2026) / 3-3192/2026 / Holban</div><img src="./pages/ru/page-01.jpg" alt="RU Page 1" loading="eager"></div>
-<div class="page-card" id="ru-p02"><div class="page-label">RU · Page 2 / 36</div><img src="./pages/ru/page-02.jpg" alt="RU Page 2" loading="lazy"></div>
-<div class="page-card" id="ru-p03"><div class="page-label">RU · Page 3 / 36</div><img src="./pages/ru/page-03.jpg" alt="RU Page 3" loading="lazy"></div>
-<div class="page-card" id="ru-p04"><div class="page-label">RU · Page 4 / 36</div><img src="./pages/ru/page-04.jpg" alt="RU Page 4" loading="lazy"></div>
-<div class="page-card" id="ru-p05"><div class="page-label">RU · Page 5 / 36</div><img src="./pages/ru/page-05.jpg" alt="RU Page 5" loading="lazy"></div>
-<div class="page-card" id="ru-p06"><div class="page-label">RU · Page 6 / 36 — MANUAL SIGNATURE (Alexei Artur MACHERET)</div><img src="./pages/ru/page-06.jpg" alt="RU Page 6" loading="eager"></div>
-<div class="page-card" id="ru-p07"><div class="page-label">RU · Page 7 / 36</div><img src="./pages/ru/page-07.jpg" alt="RU Page 7" loading="lazy"></div>
-<div class="page-card" id="ru-p08"><div class="page-label">RU · Page 8 / 36</div><img src="./pages/ru/page-08.jpg" alt="RU Page 8" loading="lazy"></div>
-<div class="page-card" id="ru-p09"><div class="page-label">RU · Page 9 / 36</div><img src="./pages/ru/page-09.jpg" alt="RU Page 9" loading="lazy"></div>
-<div class="page-card" id="ru-p10"><div class="page-label">RU · Page 10 / 36</div><img src="./pages/ru/page-10.jpg" alt="RU Page 10" loading="lazy"></div>
-<div class="page-card" id="ru-p11"><div class="page-label">RU · Page 11 / 36</div><img src="./pages/ru/page-11.jpg" alt="RU Page 11" loading="lazy"></div>
-<div class="page-card" id="ru-p12"><div class="page-label">RU · Page 12 / 36</div><img src="./pages/ru/page-12.jpg" alt="RU Page 12" loading="lazy"></div>
-<div class="page-card" id="ru-p13"><div class="page-label">RU · Page 13 / 36</div><img src="./pages/ru/page-13.jpg" alt="RU Page 13" loading="lazy"></div>
-<div class="page-card" id="ru-p14"><div class="page-label">RU · Page 14 / 36</div><img src="./pages/ru/page-14.jpg" alt="RU Page 14" loading="lazy"></div>
-<div class="page-card" id="ru-p15"><div class="page-label">RU · Page 15 / 36</div><img src="./pages/ru/page-15.jpg" alt="RU Page 15" loading="lazy"></div>
-<div class="page-card" id="ru-p16"><div class="page-label">RU · Page 16 / 36</div><img src="./pages/ru/page-16.jpg" alt="RU Page 16" loading="lazy"></div>
-<div class="page-card" id="ru-p17"><div class="page-label">RU · Page 17 / 36</div><img src="./pages/ru/page-17.jpg" alt="RU Page 17" loading="lazy"></div>
-<div class="page-card" id="ru-p18"><div class="page-label">RU · Page 18 / 36</div><img src="./pages/ru/page-18.jpg" alt="RU Page 18" loading="lazy"></div>
-<div class="page-card" id="ru-p19"><div class="page-label">RU · Page 19 / 36</div><img src="./pages/ru/page-19.jpg" alt="RU Page 19" loading="lazy"></div>
-<div class="page-card" id="ru-p20"><div class="page-label">RU · Page 20 / 36</div><img src="./pages/ru/page-20.jpg" alt="RU Page 20" loading="lazy"></div>
-<div class="page-card" id="ru-p21"><div class="page-label">RU · Page 21 / 36</div><img src="./pages/ru/page-21.jpg" alt="RU Page 21" loading="lazy"></div>
-<div class="page-card" id="ru-p22"><div class="page-label">RU · Page 22 / 36</div><img src="./pages/ru/page-22.jpg" alt="RU Page 22" loading="lazy"></div>
-<div class="page-card" id="ru-p23"><div class="page-label">RU · Page 23 / 36</div><img src="./pages/ru/page-23.jpg" alt="RU Page 23" loading="lazy"></div>
-<div class="page-card" id="ru-p24"><div class="page-label">RU · Page 24 / 36</div><img src="./pages/ru/page-24.jpg" alt="RU Page 24" loading="lazy"></div>
-<div class="page-card" id="ru-p25"><div class="page-label">RU · Page 25 / 36</div><img src="./pages/ru/page-25.jpg" alt="RU Page 25" loading="lazy"></div>
-<div class="page-card" id="ru-p26"><div class="page-label">RU · Page 26 / 36</div><img src="./pages/ru/page-26.jpg" alt="RU Page 26" loading="lazy"></div>
-<div class="page-card" id="ru-p27"><div class="page-label">RU · Page 27 / 36</div><img src="./pages/ru/page-27.jpg" alt="RU Page 27" loading="lazy"></div>
-<div class="page-card" id="ru-p28"><div class="page-label">RU · Page 28 / 36</div><img src="./pages/ru/page-28.jpg" alt="RU Page 28" loading="lazy"></div>
-<div class="page-card" id="ru-p29"><div class="page-label">RU · Page 29 / 36</div><img src="./pages/ru/page-29.jpg" alt="RU Page 29" loading="lazy"></div>
-<div class="page-card" id="ru-p30"><div class="page-label">RU · Page 30 / 36</div><img src="./pages/ru/page-30.jpg" alt="RU Page 30" loading="lazy"></div>
-<div class="page-card" id="ru-p31"><div class="page-label">RU · Page 31 / 36</div><img src="./pages/ru/page-31.jpg" alt="RU Page 31" loading="lazy"></div>
-<div class="page-card" id="ru-p32"><div class="page-label">RU · Page 32 / 36</div><img src="./pages/ru/page-32.jpg" alt="RU Page 32" loading="lazy"></div>
-<div class="page-card" id="ru-p33"><div class="page-label">RU · Page 33 / 36</div><img src="./pages/ru/page-33.jpg" alt="RU Page 33" loading="lazy"></div>
-<div class="page-card" id="ru-p34"><div class="page-label">RU · Page 34 / 36</div><img src="./pages/ru/page-34.jpg" alt="RU Page 34" loading="lazy"></div>
-<div class="page-card" id="ru-p35"><div class="page-label">RU · Page 35 / 36</div><img src="./pages/ru/page-35.jpg" alt="RU Page 35" loading="lazy"></div>
-<div class="page-card" id="ru-p36"><div class="page-label">RU · Page 36 / 36</div><img src="./pages/ru/page-36.jpg" alt="RU Page 36" loading="lazy"></div>
-  </div>
-
-  <section>
-    <h2>LEGAL PERIMETER &amp; NOTICE</h2>
-    <p class="note">Protected under Universal Declaration of Human Rights (1948) Art. 5, 8; Constitution of the Republic of Moldova Art. 4, 20, 54; peremptory norms of general international law (<i>jus cogens</i>) and obligations <i>erga omnes</i>.</p>
-    <p class="note" style="margin-top:8px;">Source snapshot locked at commit <code>ae5bcc540</code> (private archive <code>arhiv1973b/ACTOR_DEV_ENV</code>). No links redirect to GitHub repository UI.</p>
-  </section>
-
-  <footer>CASE-MACHERET-1997-2026 · Public Read-Only Court Mirror · Case 3-3192/2026</footer>
-</div>
-
-<script>
-let currentLang = 'ro';
-function switchLang(lang) {
-  currentLang = lang;
-  document.getElementById('viewer-ro').classList.toggle('active', lang === 'ro');
-  document.getElementById('viewer-ru').classList.toggle('active', lang === 'ru');
-  document.getElementById('btn-ro').classList.toggle('active', lang === 'ro');
-  document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-function jumpTo(pageNum) {
-  if (!pageNum) return;
-  const el = document.getElementById(currentLang + '-p' + pageNum);
-  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  document.getElementById('jump-select').value = '';
-}
-</script>
 </body>
 </html>
