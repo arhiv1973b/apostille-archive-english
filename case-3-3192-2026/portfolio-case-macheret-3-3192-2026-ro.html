@@ -7,7 +7,7 @@
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { background: linear-gradient(135deg, #0a0e1a 0%, #1a0f2e 100%); color: #c0d8ec; font-family: 'Share Tech Mono', monospace, sans-serif; line-height: 1.8; min-height: 100vh; }
-        .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
         header { border-bottom: 3px solid #cc1133; margin-bottom: 40px; padding-bottom: 20px; }
         h1 { font-size: 2.2em; color: #cc1133; margin-bottom: 10px; }
         .breadcrumb { font-size: 0.9em; color: #8ab0cc; }
@@ -26,14 +26,16 @@
         .back-button { display: inline-block; background: transparent; border: 2px solid #00b8e8; color: #00b8e8; padding: 12px 20px; border-radius: 4px; text-decoration: none; margin-bottom: 30px; }
         .conflict-box { background: rgba(255, 85, 85, 0.08); border: 2px solid #ff5555; border-radius: 6px; padding: 20px; margin: 20px 0; }
         .conflict-box h3 { color: #ff5555; margin-bottom: 15px; }
+        .viewer-controls { margin-bottom: 15px; display: flex; gap: 10px; flex-wrap: wrap; }
+        .viewer-btn { background: rgba(0, 184, 232, 0.2); border: 1px solid #00b8e8; color: #00b8e8; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-family: 'Share Tech Mono', monospace; font-size: 0.9em; }
+        .viewer-btn.active { background: #00b8e8; color: #0a0e1a; font-weight: bold; }
+        .preview-img { width: 100%; height: auto; border: 1px solid #8ab0cc; background: #fff; border-radius: 4px; margin: 15px 0; }
         footer { margin-top: 60px; border-top: 1px solid #0c2e4a; padding-top: 30px; text-align: center; color: #3a6080; font-size: 0.85em; }
-        ul { margin-left: 20px; margin-top: 15px; }
-        li { margin: 8px 0; }
         
         @media print {
             body { background: #ffffff !important; color: #000000 !important; }
             section { background: #f9f9f9 !important; border-left: 5px solid #333333 !important; break-inside: avoid; }
-            .back-button, footer { display: none !important; }
+            .back-button, footer, .viewer-controls { display: none !important; }
             .document-link { color: #0000ee !important; border: 1px solid #333; }
         }
     </style>
@@ -43,20 +45,20 @@
     <meta property="og:title" content="Portfolio Case Macheret — Case 3-3192/2026">
     <meta property="og:description" content="Court-stamped filing and evidence snapshots (RU & RO)">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://arhiv1973b.github.io/ACTOR_DEV_ENV/">
+    <meta property="og:url" content="https://arhiv1973b.github.io/apostille-archive-english/">
     <meta name="twitter:card" content="summary_large_image">
     <!-- End Portal OpenGraph metadata -->
 </head>
 <body>
     <div class="container">
         <div class="breadcrumb">
-            <a href="https://arhiv1973b.github.io/ACTOR_DEV_ENV/">← EVIDENCE PORTAL</a> / PORTFOLIO CASE-MACHERET 1997-2026
+            <a href="https://arhiv1973b.github.io/apostille-archive-english/">← EVIDENCE PORTAL</a> / PORTFOLIO CASE-MACHERET 1997-2026
         </div>
         <header>
             <h1>⚖️ PORTFOLIO CASE-MACHERET-1997-2026 (CASE 3-3192/2026)</h1>
             <p>Court-Stamped Filing & Evidence Snapshots (Commit: ae5bcc540)</p>
         </header>
-        <a href="https://arhiv1973b.github.io/ACTOR_DEV_ENV/" class="back-button">← Back to Portal</a>
+        <a href="https://arhiv1973b.github.io/apostille-archive-english/" class="back-button">← Back to Portal</a>
 
         <section>
             <h2>📋 FILING PROFILE / DOSARUL</h2>
@@ -81,16 +83,59 @@
         </section>
 
         <section>
-            <h2>📄 VERIFIED DIGITAL SNAPSHOTS (COMMIT: ae5bcc540)</h2>
-            <p>Both editions are verified as-is digital snapshots containing court intake stamps and handwritten signatures (36 pages each):</p>
+            <h2>👁️ VISUAL VERIFICATION: COURT STAMP & SIGNATURE</h2>
+            <p>Direct pre-rendered previews of key pages containing the court intake stamp (06/1-1-29469) and the applicant's signature:</p>
+            
+            <div style="margin-top: 20px;">
+                <h3 style="color: #00b8e8; margin-bottom: 10px;">📄 Page 1: Title & Filing Header</h3>
+                <img src="./preview-ro-page-1.png" alt="Preview RO Page 1" class="preview-img">
+            </div>
 
+            <div style="margin-top: 20px;">
+                <h3 style="color: #00b8e8; margin-bottom: 10px;">📄 Page 35: Court Registration Stamp (Judecătoria Chișinău, sediul Rîșcani)</h3>
+                <img src="./preview-ro-page-35.png" alt="Preview RO Page 35" class="preview-img">
+            </div>
+
+            <div style="margin-top: 20px;">
+                <h3 style="color: #00b8e8; margin-bottom: 10px;">📄 Page 36: Applicant Signature & Conclusion</h3>
+                <img src="./preview-ro-page-36.png" alt="Preview RO Page 36" class="preview-img">
+            </div>
+        </section>
+
+        <section>
+            <h2>📖 INLINE DOCUMENT VIEWER</h2>
+            <p>Direct browser viewing of the complete 36-page portfolios:</p>
+            
+            <div class="viewer-controls" style="margin-top: 20px;">
+                <button class="viewer-btn active" onclick="switchPdf('./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf#view=FitH', this)">🇷🇴 RO Version (36 pages)</button>
+                <button class="viewer-btn" onclick="switchPdf('./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf#view=FitH', this)">🇷🇺 RU Version (36 pages)</button>
+                <a id="fullscreenLink" href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" target="_blank" class="viewer-btn" style="text-decoration: none; display: inline-block;">Open Fullscreen ↗</a>
+            </div>
+
+            <iframe id="pdfViewer" src="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf#view=FitH" style="width:100%; height:85vh; border:1px solid #cc1133; background:#fff; border-radius: 4px;" title="Case 3-3192/2026 PDF"></iframe>
+            
+            <script>
+                function switchPdf(pdfUrl, btn) {
+                    document.getElementById('pdfViewer').src = pdfUrl;
+                    document.getElementById('fullscreenLink').href = pdfUrl.split('#')[0];
+                    document.querySelectorAll('.viewer-btn').forEach(b => {
+                        if(b.tagName === 'BUTTON') b.classList.remove('active');
+                    });
+                    if(btn) btn.classList.add('active');
+                }
+            </script>
+        </section>
+
+        <section>
+            <h2>📄 VERIFIED DIGITAL SNAPSHOTS & DIRECT DOWNLOADS</h2>
             <div class="evidence-box">
                 <h3>🇷🇴 Versiunea în limba română (RO) - VERIFIED</h3>
                 <div class="evidence-item"><strong>File:</strong> PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf</div>
                 <div class="evidence-item"><strong>Pages:</strong> 36 pages</div>
                 <div class="evidence-item"><strong>Size:</strong> 6,494,195 bytes</div>
                 <div class="evidence-item"><strong>SHA-256:</strong> b4811b0c3243b60899e551255ad55fcc90db47ad212501387c1e677343d82003</div>
-                <a href="https://github.com/arhiv1973b/apostille-archive-english/blob/3c78b08dfbc59697a00ad132b101ce736cf6b13e/case-3-3192-2026/PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" class="document-link" target="_blank">View Commit-Pinned RO Snapshot</a>
+                <a href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" class="document-link" target="_blank">Download RO PDF Directly</a>
+                <a href="https://github.com/arhiv1973b/apostille-archive-english/blob/3c78b08dfbc59697a00ad132b101ce736cf6b13e/case-3-3192-2026/PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21_RO.pdf" class="document-link" target="_blank">GitHub Source Ref (ae5bcc540)</a>
             </div>
 
             <div class="evidence-box">
@@ -99,7 +144,8 @@
                 <div class="evidence-item"><strong>Pages:</strong> 36 pages</div>
                 <div class="evidence-item"><strong>Size:</strong> 6,508,683 bytes</div>
                 <div class="evidence-item"><strong>SHA-256:</strong> 5e9dca002545b74e226e8fb7f8fb996e405b11e153a33f04d6d3e5edcf84744d</div>
-                <a href="https://github.com/arhiv1973b/apostille-archive-english/blob/3c78b08dfbc59697a00ad132b101ce736cf6b13e/case-3-3192-2026/PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf" class="document-link" target="_blank">View Commit-Pinned RU Snapshot</a>
+                <a href="./PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf" class="document-link" target="_blank">Download RU PDF Directly</a>
+                <a href="https://github.com/arhiv1973b/apostille-archive-english/blob/3c78b08dfbc59697a00ad132b101ce736cf6b13e/case-3-3192-2026/PORTFOLIO_CASE-MACHERET-1997-2026_2026-12-21.pdf" class="document-link" target="_blank">GitHub Source Ref (ae5bcc540)</a>
             </div>
         </section>
 
@@ -129,7 +175,7 @@
         </section>
 
         <footer>
-            <p>CASE-MACHERET-1997-2026 | A©tor Protected Archive | Commit: ae5bcc540 / 00c18783a</p>
+            <p>CASE-MACHERET-1997-2026 | A©tor Protected Archive | Commit: ae5bcc540 / 00c18783a / ffe0d0e</p>
         </footer>
     </div>
 </body>
