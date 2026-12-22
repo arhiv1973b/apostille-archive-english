@@ -1,0 +1,83 @@
+name: Build Unified PDF v4 (case-3-3192-2026)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-v4:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout gh-pages
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pypdf
+        run: pip install --no-cache-dir pypdf
+
+      - name: Merge PDFs and update manifest
+        run: |
+          python3 - <<'EOF'
+          import hashlib, json, pathlib
+          from pypdf import PdfWriter
+
+          case_dir = pathlib.Path("case-3-3192-2026")
+          sources = [
+              (case_dir / "Supliment_Holban_3-3192-2026_RO_RU_v3.pdf",
+               "4c852e13455c113328bdf5bbe86a888a5060fb3cbd7309f40c7cf090647d5f52"),
+              (case_dir / "2020-11-23CSJnr743Alexandrp7.pdf",
+               "08df39e77dfe56c732289734a162524aff0ff2e8aed1cbbb9452f6ffef5423a8"),
+              (pathlib.Path("apostille_7H2Q3790FZEI5_2013073926618.pdf"),
+               "baf1d7b95082b99da437545cbbc3415bb21ceb1779a8b83ba850c72814c06f43"),
+          ]
+
+          writer = PdfWriter()
+          for path, expected_sha in sources:
+              assert path.exists(), f"Missing: {path}"
+              data = path.read_bytes()
+              actual_sha = hashlib.sha256(data).hexdigest()
+              assert actual_sha == expected_sha, f"SHA mismatch for {path}: {actual_sha}"
+              writer.append(str(path))
+
+          out_pdf = case_dir / "Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf"
+          with out_pdf.open("wb") as f:
+              writer.write(f)
+          total_pages = len(writer.pages)
+          writer.close()
+
+          out_bytes = out_pdf.read_bytes()
+          out_sha = hashlib.sha256(out_bytes).hexdigest()
+
+          manifest_path = case_dir / "manifest-3-3192-2026.json"
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          manifest["v4_unified_pdf"] = {
+              "file": out_pdf.name,
+              "pages": total_pages,
+              "bytes": len(out_bytes),
+              "sha256": out_sha,
+              "url": f"https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/{out_pdf.name}",
+              "built_by": "GitHub Actions (.github/workflows/build-v4.yml)"
+          }
+          manifest_path.write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+              newline="\n"
+          )
+          print(f"BUILT: {out_pdf} | pages={total_pages} | bytes={len(out_bytes)} | sha256={out_sha}")
+          EOF
+
+      - name: Commit and push v4 PDF + manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add case-3-3192-2026/Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf case-3-3192-2026/manifest-3-3192-2026.json
+          git diff --cached --quiet || git commit -m "case-3-3192-2026: build unified PDF v4 in cloud via GitHub Actions"
+          git push origin gh-pages
