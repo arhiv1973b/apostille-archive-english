@@ -22,5 +22,22 @@
     "size_bytes": 5463058,
     "sha256": "d7bc42a3bf95767addb23492ab3a49008829a6488ce7c4e7b6ad549cd8f2ef8a",
     "pages": 0
+  },
+  "v4_external_and_root_refs": {
+    "apostille_1_568_98": {
+      "path": "../apostille_7H2Q3790FZEI5_2013073926618.pdf",
+      "url": "https://arhiv1973b.github.io/apostille-archive-english/apostille_7H2Q3790FZEI5_2013073926618.pdf",
+      "sha256": "baf1d7b95082b99da437545cbbc3415bb21ceb1779a8b83ba850c72814c06f43",
+      "pages": 6
+    },
+    "sti_mai_8_6_1_m_562_26_pdf": {
+      "source": "gmail_arhiv240",
+      "thread_id": "1a1e47a2a7c198fa",
+      "sha256": "4f99f4e7983867f7980d294f897f28a84684d379af0386bdc4279278e6006de2",
+      "translation_md": "traducere-integrala-STI-MAI-8-6-1-M-562-26-RO.md"
+    },
+    "ec_0079904_mpay_300379462022": {
+      "note": "MPay 00 0551 7998 4819 (04.12.2026, 390,00 MDL), ref Supliment v2 Drive ID 1FnMZ6ySRYi9L57aRuPH0FXwX2f2aPxcQ"
+    }
   }
 }
