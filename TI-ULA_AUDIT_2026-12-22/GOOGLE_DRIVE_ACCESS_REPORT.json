@@ -1,0 +1,14 @@
+{
+  "file_target": {
+    "name": "2020-11-23_CSJ_nr743_Alexandr_p7.pdf",
+    "url": "https://drive.google.com/file/d/1eph8Pafxhlz-E3Ay1pRNdfR2zmaPtz3h/view",
+    "expected_sha256": "08df39e77dfe56c732289734a162524aff0ff2e8aed1cbbb9452f6ffef5423a8",
+    "access_status": "AUTHENTICATED_VIEWER / OWNER_ONLY (Direct unauthenticated HTTP returns HTML login prompt or redirect)",
+    "local_copy_verified": true
+  },
+  "folder_target": {
+    "name": "HUB_alexeimaceret7",
+    "url": "https://drive.google.com/drive/folders/1UC0DVjGNKv-W0OZxGpTloEDOegOl1x0u",
+    "access_status": "AUTHENTICATED_VIEWER / PRIVATE"
+  }
+}

@@ -1,0 +1,1151 @@
+{
+  "timestamp": "2026-12-22T20:18:48.789646+00:00",
+  "workspace_root": "H:\\gh_pages_3_3192",
+  "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "git_status": {
+    "porcelain": "?? _run_actor_audit.py\n?? case-3-3192-2026/_sti_mai_raw_ru.txt",
+    "head": "4c3f125df2e43a91ae90dd78cbe3d4b17c466dc6",
+    "branch": "gh-pages"
+  },
+  "installed_packages": [
+    {
+      "name": "absl-py",
+      "version": "2.5.0"
+    },
+    {
+      "name": "accelerate",
+      "version": "1.14.0"
+    },
+    {
+      "name": "aiofile",
+      "version": "3.12.3"
+    },
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1"
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.14.1"
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.4"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.15.1"
+    },
+    {
+      "name": "asn1crypto",
+      "version": "1.5.1"
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0"
+    },
+    {
+      "name": "audioop-lts",
+      "version": "0.2.2"
+    },
+    {
+      "name": "audioread",
+      "version": "3.1.0"
+    },
+    {
+      "name": "authlib",
+      "version": "1.9.1"
+    },
+    {
+      "name": "autocommand",
+      "version": "2.2.2"
+    },
+    {
+      "name": "backports.tarfile",
+      "version": "1.2.0"
+    },
+    {
+      "name": "beartype",
+      "version": "0.23.1"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0"
+    },
+    {
+      "name": "blinker",
+      "version": "1.9.0"
+    },
+    {
+      "name": "brotli",
+      "version": "1.2.0"
+    },
+    {
+      "name": "build",
+      "version": "1.5.0"
+    },
+    {
+      "name": "cachetools",
+      "version": "7.2.8"
+    },
+    {
+      "name": "caio",
+      "version": "0.12.10"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.10.23"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2"
+    },
+    {
+      "name": "click",
+      "version": "7.1.2"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0"
+    },
+    {
+      "name": "cryptography",
+      "version": "50.0.1"
+    },
+    {
+      "name": "cssselect2",
+      "version": "0.10.1"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "name": "cyclopts",
+      "version": "5.3.2"
+    },
+    {
+      "name": "decorator",
+      "version": "5.3.1"
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1"
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0"
+    },
+    {
+      "name": "dnspython",
+      "version": "2.9.1"
+    },
+    {
+      "name": "docstring-parser",
+      "version": "0.18.0"
+    },
+    {
+      "name": "easyocr",
+      "version": "1.7.2"
+    },
+    {
+      "name": "ee-cli",
+      "version": "1.1.3"
+    },
+    {
+      "name": "email-validator",
+      "version": "2.3.0"
+    },
+    {
+      "name": "exceptiongroup",
+      "version": "1.3.1"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.166.0"
+    },
+    {
+      "name": "fastmcp",
+      "version": "4.1.4"
+    },
+    {
+      "name": "fastmcp-slim",
+      "version": "4.1.4"
+    },
+    {
+      "name": "filelock",
+      "version": "3.29.0"
+    },
+    {
+      "name": "flask",
+      "version": "3.1.3"
+    },
+    {
+      "name": "flask-cors",
+      "version": "6.0.5"
+    },
+    {
+      "name": "flet",
+      "version": "0.86.4"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.64.0"
+    },
+    {
+      "name": "fpdf2",
+      "version": "2.8.9"
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.4.0"
+    },
+    {
+      "name": "geographiclib",
+      "version": "2.1"
+    },
+    {
+      "name": "geopy",
+      "version": "2.5.0"
+    },
+    {
+      "name": "google-ai-generativelanguage",
+      "version": "0.6.15"
+    },
+    {
+      "name": "google-antigravity",
+      "version": "0.1.9"
+    },
+    {
+      "name": "google-api-core",
+      "version": "2.25.2"
+    },
+    {
+      "name": "google-api-python-client",
+      "version": "2.198.0"
+    },
+    {
+      "name": "google-auth",
+      "version": "2.59.0"
+    },
+    {
+      "name": "google-auth-httplib2",
+      "version": "0.4.1"
+    },
+    {
+      "name": "google-auth-oauthlib",
+      "version": "1.4.0"
+    },
+    {
+      "name": "google-genai",
+      "version": "2.31.0"
+    },
+    {
+      "name": "google-generativeai",
+      "version": "0.8.6"
+    },
+    {
+      "name": "googleapis-common-protos",
+      "version": "1.75.0"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.2"
+    },
+    {
+      "name": "griffelib",
+      "version": "2.4.1"
+    },
+    {
+      "name": "grpcio",
+      "version": "1.83.0"
+    },
+    {
+      "name": "grpcio-status",
+      "version": "1.71.2"
+    },
+    {
+      "name": "grpcio-tools",
+      "version": "1.83.0"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.6.0"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.10.0"
+    },
+    {
+      "name": "httplib2",
+      "version": "0.31.2"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1"
+    },
+    {
+      "name": "httpx-sse",
+      "version": "0.4.3"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.10.0"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "1.22.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.20"
+    },
+    {
+      "name": "imageio",
+      "version": "2.37.3"
+    },
+    {
+      "name": "img2pdf",
+      "version": "0.6.3"
+    },
+    {
+      "name": "importlib-metadata",
+      "version": "8.7.1"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1"
+    },
+    {
+      "name": "installer",
+      "version": "1.0.1"
+    },
+    {
+      "name": "itsdangerous",
+      "version": "2.2.0"
+    },
+    {
+      "name": "jaraco-context",
+      "version": "6.1.0"
+    },
+    {
+      "name": "jaraco-functools",
+      "version": "4.4.0"
+    },
+    {
+      "name": "jaraco.text",
+      "version": "4.0.0"
+    },
+    {
+      "name": "jcs",
+      "version": "0.3.0"
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "joblib",
+      "version": "1.5.3"
+    },
+    {
+      "name": "joserfc",
+      "version": "1.7.7"
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.33"
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.1.1"
+    },
+    {
+      "name": "jsonref",
+      "version": "1.1.0"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0"
+    },
+    {
+      "name": "jsonschema-path",
+      "version": "0.5.0"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1"
+    },
+    {
+      "name": "langchain",
+      "version": "1.3.11"
+    },
+    {
+      "name": "langchain-classic",
+      "version": "1.0.8"
+    },
+    {
+      "name": "langchain-community",
+      "version": "0.4.2"
+    },
+    {
+      "name": "langchain-core",
+      "version": "1.4.9"
+    },
+    {
+      "name": "langchain-protocol",
+      "version": "0.0.18"
+    },
+    {
+      "name": "langchain-text-splitters",
+      "version": "1.1.2"
+    },
+    {
+      "name": "langgraph",
+      "version": "1.2.8"
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.1.1"
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "version": "1.1.0"
+    },
+    {
+      "name": "langgraph-sdk",
+      "version": "0.4.2"
+    },
+    {
+      "name": "langsmith",
+      "version": "0.10.0"
+    },
+    {
+      "name": "lazy-loader",
+      "version": "0.5"
+    },
+    {
+      "name": "librosa",
+      "version": "0.11.0"
+    },
+    {
+      "name": "llvmlite",
+      "version": "0.49.0"
+    },
+    {
+      "name": "lxml",
+      "version": "6.1.3"
+    },
+    {
+      "name": "markdown",
+      "version": "3.10.3"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.2.0"
+    },
+    {
+      "name": "markdownify",
+      "version": "1.2.3"
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2"
+    },
+    {
+      "name": "mcp",
+      "version": "1.28.1"
+    },
+    {
+      "name": "mcp-types",
+      "version": "2.3.0"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "name": "more-itertools",
+      "version": "11.1.0"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "msgpack",
+      "version": "1.2.0"
+    },
+    {
+      "name": "multidict",
+      "version": "6.7.1"
+    },
+    {
+      "name": "nab-index",
+      "version": "0.0.11"
+    },
+    {
+      "name": "nab-python",
+      "version": "0.0.11"
+    },
+    {
+      "name": "nab-resolver",
+      "version": "0.0.11"
+    },
+    {
+      "name": "narwhals",
+      "version": "2.22.1"
+    },
+    {
+      "name": "neo4j",
+      "version": "6.3.1"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1"
+    },
+    {
+      "name": "ninja",
+      "version": "1.13.0"
+    },
+    {
+      "name": "numba",
+      "version": "0.67.0"
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.4"
+    },
+    {
+      "name": "oauthlib",
+      "version": "3.3.1"
+    },
+    {
+      "name": "ollama",
+      "version": "0.6.2"
+    },
+    {
+      "name": "openai-whisper",
+      "version": "20250625"
+    },
+    {
+      "name": "openapi-pydantic",
+      "version": "0.6.0"
+    },
+    {
+      "name": "opencv-python",
+      "version": "5.0.0.93"
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "5.0.0.93"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.44.0"
+    },
+    {
+      "name": "orjson",
+      "version": "3.11.9"
+    },
+    {
+      "name": "ormsgpack",
+      "version": "1.12.2"
+    },
+    {
+      "name": "oscrypto",
+      "version": "1.3.0"
+    },
+    {
+      "name": "packaging",
+      "version": "26.2"
+    },
+    {
+      "name": "pandas",
+      "version": "3.0.3"
+    },
+    {
+      "name": "pathable",
+      "version": "0.6.0"
+    },
+    {
+      "name": "pathspec",
+      "version": "1.1.1"
+    },
+    {
+      "name": "pdf2image",
+      "version": "1.17.0"
+    },
+    {
+      "name": "pdfminer-six",
+      "version": "20260107"
+    },
+    {
+      "name": "pdfplumber",
+      "version": "0.11.10"
+    },
+    {
+      "name": "pendulum",
+      "version": "2.1.2"
+    },
+    {
+      "name": "pikepdf",
+      "version": "10.18.0"
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0"
+    },
+    {
+      "name": "pillow-heif",
+      "version": "1.5.0"
+    },
+    {
+      "name": "pip",
+      "version": "26.2.1"
+    },
+    {
+      "name": "pip-tools",
+      "version": "7.5.3"
+    },
+    {
+      "name": "pipdeptree",
+      "version": "4.1.0"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.10.0"
+    },
+    {
+      "name": "playwright",
+      "version": "1.61.0"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0"
+    },
+    {
+      "name": "poetry-core",
+      "version": "2.5.0"
+    },
+    {
+      "name": "pooch",
+      "version": "1.9.0"
+    },
+    {
+      "name": "poppler-utils",
+      "version": "0.1.0"
+    },
+    {
+      "name": "portalocker",
+      "version": "4.4.2"
+    },
+    {
+      "name": "propcache",
+      "version": "0.5.2"
+    },
+    {
+      "name": "proto-plus",
+      "version": "1.28.0"
+    },
+    {
+      "name": "protobuf",
+      "version": "4.25.9"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "py-key-value-aio",
+      "version": "0.4.6"
+    },
+    {
+      "name": "pyasn1",
+      "version": "0.6.4"
+    },
+    {
+      "name": "pyasn1-modules",
+      "version": "0.4.2"
+    },
+    {
+      "name": "pyclipper",
+      "version": "1.4.0"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5"
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.14.2"
+    },
+    {
+      "name": "pydicom",
+      "version": "3.0.2"
+    },
+    {
+      "name": "pydyf",
+      "version": "0.12.1"
+    },
+    {
+      "name": "pyee",
+      "version": "13.0.1"
+    },
+    {
+      "name": "pygments",
+      "version": "2.20.0"
+    },
+    {
+      "name": "pyhanko",
+      "version": "0.38.1"
+    },
+    {
+      "name": "pyhanko-certvalidator",
+      "version": "0.33.0"
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.13.0"
+    },
+    {
+      "name": "pymupdf",
+      "version": "1.27.2.3"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.2"
+    },
+    {
+      "name": "pypdf",
+      "version": "6.14.2"
+    },
+    {
+      "name": "pypdf2",
+      "version": "3.0.1"
+    },
+    {
+      "name": "pypdfium2",
+      "version": "5.8.0"
+    },
+    {
+      "name": "pyperclip",
+      "version": "1.11.0"
+    },
+    {
+      "name": "pyphen",
+      "version": "0.18.1"
+    },
+    {
+      "name": "pyproject-hooks",
+      "version": "1.2.0"
+    },
+    {
+      "name": "pyreadline3",
+      "version": "3.5.6"
+    },
+    {
+      "name": "pytesseract",
+      "version": "0.3.13"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0"
+    },
+    {
+      "name": "python-bidi",
+      "version": "0.6.10"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "name": "python-docx",
+      "version": "1.2.0"
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.2"
+    },
+    {
+      "name": "python-magic",
+      "version": "0.4.27"
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.32"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.3.post1"
+    },
+    {
+      "name": "pytzdata",
+      "version": "2020.1"
+    },
+    {
+      "name": "pywin32",
+      "version": "312"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.3"
+    },
+    {
+      "name": "pyzbar",
+      "version": "0.1.9"
+    },
+    {
+      "name": "qrcode",
+      "version": "8.2"
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0"
+    },
+    {
+      "name": "regex",
+      "version": "2026.4.4"
+    },
+    {
+      "name": "repath",
+      "version": "0.9.0"
+    },
+    {
+      "name": "reportlab",
+      "version": "5.0.1"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2"
+    },
+    {
+      "name": "requests-oauthlib",
+      "version": "2.0.0"
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0"
+    },
+    {
+      "name": "rich-rst",
+      "version": "2.2.0"
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.5.1"
+    },
+    {
+      "name": "ruff",
+      "version": "0.16.3"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0"
+    },
+    {
+      "name": "scikit-image",
+      "version": "0.26.0"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.9.0"
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.0"
+    },
+    {
+      "name": "sentence-transformers",
+      "version": "5.6.0"
+    },
+    {
+      "name": "sentencepiece",
+      "version": "0.2.1"
+    },
+    {
+      "name": "setuptools",
+      "version": "81.0.0"
+    },
+    {
+      "name": "shapely",
+      "version": "2.1.2"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1"
+    },
+    {
+      "name": "soundfile",
+      "version": "0.14.0"
+    },
+    {
+      "name": "soupsieve",
+      "version": "2.10"
+    },
+    {
+      "name": "soxr",
+      "version": "1.1.0"
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.0.51"
+    },
+    {
+      "name": "srt",
+      "version": "3.5.3"
+    },
+    {
+      "name": "sse-starlette",
+      "version": "3.4.5"
+    },
+    {
+      "name": "standard-aifc",
+      "version": "3.13.0"
+    },
+    {
+      "name": "standard-chunk",
+      "version": "3.13.0"
+    },
+    {
+      "name": "standard-sunau",
+      "version": "3.13.0"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tenacity",
+      "version": "9.1.4"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.6.0"
+    },
+    {
+      "name": "tifffile",
+      "version": "2026.6.1"
+    },
+    {
+      "name": "tiktoken",
+      "version": "0.13.0"
+    },
+    {
+      "name": "tinycss2",
+      "version": "1.5.1"
+    },
+    {
+      "name": "tinyhtml5",
+      "version": "2.1.0"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.22.2"
+    },
+    {
+      "name": "tomli",
+      "version": "2.4.1"
+    },
+    {
+      "name": "tomli-w",
+      "version": "1.2.0"
+    },
+    {
+      "name": "torch",
+      "version": "2.13.0"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.28.0"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.67.3"
+    },
+    {
+      "name": "transformers",
+      "version": "5.13.0"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.4"
+    },
+    {
+      "name": "typer",
+      "version": "0.3.2"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.4"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.2"
+    },
+    {
+      "name": "tzlocal",
+      "version": "5.4.5"
+    },
+    {
+      "name": "uncalled-for",
+      "version": "0.4.1"
+    },
+    {
+      "name": "uritemplate",
+      "version": "4.2.0"
+    },
+    {
+      "name": "uritools",
+      "version": "7.0.0"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0"
+    },
+    {
+      "name": "uuid-utils",
+      "version": "0.16.2"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.52.1"
+    },
+    {
+      "name": "vosk",
+      "version": "0.3.45"
+    },
+    {
+      "name": "watchdog",
+      "version": "6.0.0"
+    },
+    {
+      "name": "watchfiles",
+      "version": "1.3.0"
+    },
+    {
+      "name": "weasyprint",
+      "version": "69.0"
+    },
+    {
+      "name": "webencodings",
+      "version": "0.6.1"
+    },
+    {
+      "name": "websockets",
+      "version": "16.1.1"
+    },
+    {
+      "name": "werkzeug",
+      "version": "3.1.8"
+    },
+    {
+      "name": "wheel",
+      "version": "0.47.0"
+    },
+    {
+      "name": "xxhash",
+      "version": "3.8.0"
+    },
+    {
+      "name": "yarl",
+      "version": "1.24.2"
+    },
+    {
+      "name": "zipp",
+      "version": "3.23.0"
+    },
+    {
+      "name": "zopfli",
+      "version": "0.4.3"
+    },
+    {
+      "name": "zstandard",
+      "version": "0.25.0"
+    }
+  ],
+  "tools": {
+    "git": {
+      "available": true,
+      "output": "git version 2.55.0.windows.3"
+    },
+    "gh": {
+      "available": true,
+      "output": "gh version 2.96.0 (2026-07-02)"
+    },
+    "python": {
+      "available": true,
+      "output": "Python 3.14.6"
+    },
+    "pip": {
+      "available": true,
+      "output": "pip 26.2.1 from C:\\Python314\\Lib\\site-packages\\pip (python 3.14)"
+    }
+  }
+}

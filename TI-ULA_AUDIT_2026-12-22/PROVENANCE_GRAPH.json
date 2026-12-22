@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-22T20:30:24.675069+00:00",
+  "protocol": "TI-ULA Universal Agent v5.1",
+  "nodes": [
+    {
+      "path": "case-3-3192-2026\\Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf",
+      "sha256": "1511390685e4a123194beb2237ed89340e26a35d8e38d26b89dc6df7322a0ab8",
+      "size_bytes": 10488936,
+      "status": "VERIFIED"
+    },
+    {
+      "path": "case-3-3192-2026\\manifest-3-3192-2026.json",
+      "sha256": "44422b93afa0833ddf5dc5f29a899897d55a749401a096a38d3a7c0a6bbdfcf9",
+      "size_bytes": 2017,
+      "status": "VERIFIED"
+    },
+    {
+      "path": "case-3-3192-2026\\portfolio-case-macheret-3-3192-2026-v4-ro.html",
+      "sha256": "7644d80c688b8a37843aa5fbd019abd8a3aee99668aff5e859f6cdeeceec275b",
+      "size_bytes": 3556,
+      "status": "VERIFIED"
+    },
+    {
+      "path": "case-3-3192-2026\\traducere-integrala-STI-MAI-8-6-1-M-562-26-RO.md",
+      "sha256": "cc805c919967f49cce89f95edd596e1a0f712d1282cf011e28996102bb73b23c",
+      "size_bytes": 2479,
+      "status": "VERIFIED"
+    },
+    {
+      "path": "apostille_7H2Q3790FZEI5_2013073926618.pdf",
+      "sha256": "baf1d7b95082b99da437545cbbc3415bb21ceb1779a8b83ba850c72814c06f43",
+      "size_bytes": 5075808,
+      "status": "VERIFIED"
+    }
+  ],
+  "edges": [
+    {
+      "source": "portfolio-case-macheret-3-3192-2026-v4-ro.html",
+      "target": "Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf",
+      "relation": "references_master_pdf"
+    },
+    {
+      "source": "portfolio-case-macheret-3-3192-2026-v4-ro.html",
+      "target": "manifest-3-3192-2026.json",
+      "relation": "references_manifest"
+    },
+    {
+      "source": "manifest-3-3192-2026.json",
+      "target": "Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf",
+      "relation": "contains_hash"
+    }
+  ]
+}

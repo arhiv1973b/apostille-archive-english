@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/portfolio-case-macheret-3-3192-2026-v4-ro.html",
+    "final_url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/portfolio-case-macheret-3-3192-2026-v4-ro.html",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "3556"
+  },
+  {
+    "url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf",
+    "final_url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "content_length": "10488936"
+  },
+  {
+    "url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/manifest-3-3192-2026.json",
+    "final_url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/manifest-3-3192-2026.json",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "content_length": "2017"
+  },
+  {
+    "url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/traducere-integrala-STI-MAI-8-6-1-M-562-26-RO.md",
+    "final_url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/traducere-integrala-STI-MAI-8-6-1-M-562-26-RO.md",
+    "status": 200,
+    "content_type": "text/markdown; charset=utf-8",
+    "content_length": "2479"
+  },
+  {
+    "url": "https://arhiv1973b.github.io/apostille-archive-english/apostille_7H2Q3790FZEI5_2013073926618.pdf",
+    "final_url": "https://arhiv1973b.github.io/apostille-archive-english/apostille_7H2Q3790FZEI5_2013073926618.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "content_length": "5075808"
+  }
+]
