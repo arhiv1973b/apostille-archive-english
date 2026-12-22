@@ -2,11 +2,12 @@ import sys
 import subprocess
 import json
 import py_compile
+import re
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-AUDIT_DIR = ROOT / "TI-ULA_AUDIT_2026-12-22"
+AUDIT_DIR = Path(__file__).resolve().parent
 
 
 def log(msg, success=True):
@@ -17,7 +18,7 @@ def log(msg, success=True):
 def main():
     all_passed = True
 
-    print("=== TI-ULA v5.1 Full Self-Diagnosis ===")
+    print("=== TI-ULA v5.1 Full Self-Diagnosis (Stage 2) ===")
 
     # 1. Python version and syntax check
     print(f"Python Version: {sys.version}")
@@ -101,24 +102,42 @@ def main():
     else:
         all_passed = False
 
-    # 5. Master audit report checks (no duplicate numbers 1-8, no outdated push status)
+    # 5. Master audit report checks (strict numbering 1..N via regex, status matches git sync state)
     report_path = AUDIT_DIR / "MASTER_AUDIT_REPORT.md"
     if report_path.exists():
         content = report_path.read_text(encoding="utf-8")
-        has_dup = "7." in content and content.count("7.") > 1
-        has_outdated = "LOCAL_COMMIT_ONLY" in content or "PUSH_FAILED" in content
-        if (
-            not has_dup
-            and not has_outdated
-            and ("PUSHED_AND_VERIFIED" in content or "dfaec52" in content)
-        ):
-            log("5. MASTER_AUDIT_REPORT.md structure and status check passed.")
-        else:
+
+        # Parse strict list numbering
+        numbers = []
+        for line in content.splitlines():
+            m = re.match(r"^\s*(\d+)\.\s+", line)
+            if m:
+                numbers.append(int(m.group(1)))
+
+        expected_numbers = list(range(1, len(numbers) + 1))
+        numbering_valid = (numbers == expected_numbers) and len(numbers) > 0
+
+        if not numbering_valid:
             log(
-                "5. MASTER_AUDIT_REPORT.md contains formatting issues, duplicate numbers, or outdated status.",
+                f"5. MASTER_AUDIT_REPORT.md checklist numbering invalid or has gaps/duplicates: {numbers}",
                 False,
             )
             all_passed = False
+
+        # Check push status consistency with git sync
+        has_pushed_status = "PUSHED_AND_VERIFIED" in content
+        if git_ok and not has_pushed_status:
+            log(
+                "5. MASTER_AUDIT_REPORT.md status does not reflect successful synchronization (PUSHED_AND_VERIFIED missing).",
+                False,
+            )
+            all_passed = False
+        elif not numbering_valid:
+            pass
+        else:
+            log(
+                "5. MASTER_AUDIT_REPORT.md structure, strict numbering, and sync status checks passed."
+            )
     else:
         log("5. MASTER_AUDIT_REPORT.md missing.", False)
         all_passed = False

@@ -1,0 +1,118 @@
+{
+  "total_wasted_bytes": 32697115,
+  "total_wasted_mb": 31.18,
+  "duplicate_groups": [
+    {
+      "sha256": "1a9d60c3aab29d1f2a0c4bb9672055abf382b24b9df40e74288944433b5042ef",
+      "primary": "apostille_356V078ZELIK9_2013073928629.pdf",
+      "duplicates": [
+        {
+          "name": "apostille_3S6V078ZELJK9_2013073928629.pdf",
+          "size": 3686843,
+          "repo_references": 11
+        }
+      ]
+    },
+    {
+      "sha256": "22fddc4a52129c8de9d42fa9f78e18bd87e00410ab97117024b0ef843aee74a8",
+      "primary": "apostille_402V205Z9TCG2_2013073973599.pdf",
+      "duplicates": [
+        {
+          "name": "apostille_4O2V205Z9TCG2_2013073973599.pdf",
+          "size": 925977,
+          "repo_references": 11
+        }
+      ]
+    },
+    {
+      "sha256": "f7e033be9feddcf46679faade6850577290160c6cd4fdd7db0a760e14c70283e",
+      "primary": "apostille_812N14CVELIQ5_2013073980269.pdf",
+      "duplicates": [
+        {
+          "name": "apostille_8I2N14CVELIQ5_2013073980269.pdf",
+          "size": 9501374,
+          "repo_references": 11
+        }
+      ]
+    },
+    {
+      "sha256": "a21d015ff78272a65878f804ad364147df461ff3729c9a09e1831b03d71c808f",
+      "primary": "apostille_9OVS71FRKM453_2013073942632.pdf",
+      "duplicates": [
+        {
+          "name": "apostille_9OVS71FRKM4S3_2013073942632.pdf",
+          "size": 821205,
+          "repo_references": 11
+        }
+      ]
+    },
+    {
+      "sha256": "5a66f103f4128b34d20bdf58615df0a0e03afdc32f97b5dc50233702fbabd36a",
+      "primary": "apostille_BO1SF0EV8U6P7_2013073999025.pdf",
+      "duplicates": [
+        {
+          "name": "apostille_BO1SF0EVBU6P7_2013073999025.pdf",
+          "size": 11669133,
+          "repo_references": 0
+        }
+      ]
+    },
+    {
+      "sha256": "a5b50719ed9063c111315318f2d1060381779e9add6549156d117b73424b6cfc",
+      "primary": "apostille_EJ3U9703FPFS4_2013074155734.pdf",
+      "duplicates": [
+        {
+          "name": "apostille_EJBU9703FPF54_2013074155734.pdf",
+          "size": 1017883,
+          "repo_references": 0
+        }
+      ]
+    },
+    {
+      "sha256": "6baa6e6129584fab184934948ad897bbc098cf5ad362b7e8c6d516ca389347d6",
+      "primary": "apostille_FN5P1X6ZIP6R3_2013074048357.pdf",
+      "duplicates": [
+        {
+          "name": "apostille_FN5P1X6ZIP6R3_2013074048357 (2).pdf",
+          "size": 4937932,
+          "repo_references": 0
+        }
+      ]
+    },
+    {
+      "sha256": "884cd78009287f4e63fc8506245c62157b15aaf0f4f98297f7ac80a245ca44b4",
+      "primary": "apostille-registry.html",
+      "duplicates": [
+        {
+          "name": "apostille-registry-fixed.html",
+          "size": 68384,
+          "repo_references": 3
+        },
+        {
+          "name": "apostille_archive_english.html",
+          "size": 68384,
+          "repo_references": 0
+        }
+      ]
+    }
+  ],
+  "reference_counts": {
+    "apostille_356V078ZELIK9_2013073928629.pdf": 0,
+    "apostille_3S6V078ZELJK9_2013073928629.pdf": 11,
+    "apostille_402V205Z9TCG2_2013073973599.pdf": 0,
+    "apostille_4O2V205Z9TCG2_2013073973599.pdf": 11,
+    "apostille_812N14CVELIQ5_2013073980269.pdf": 0,
+    "apostille_8I2N14CVELIQ5_2013073980269.pdf": 11,
+    "apostille_9OVS71FRKM453_2013073942632.pdf": 0,
+    "apostille_9OVS71FRKM4S3_2013073942632.pdf": 11,
+    "apostille_BO1SF0EV8U6P7_2013073999025.pdf": 11,
+    "apostille_BO1SF0EVBU6P7_2013073999025.pdf": 0,
+    "apostille_EJ3U9703FPFS4_2013074155734.pdf": 11,
+    "apostille_EJBU9703FPF54_2013074155734.pdf": 0,
+    "apostille_FN5P1X6ZIP6R3_2013074048357 (2).pdf": 0,
+    "apostille_FN5P1X6ZIP6R3_2013074048357.pdf": 11,
+    "apostille-registry-fixed.html": 3,
+    "apostille-registry.html": 0,
+    "apostille_archive_english.html": 0
+  }
+}

@@ -37,7 +37,7 @@ def main():
     args = parser.parse_args()
 
     ROOT = Path(args.root).resolve()
-    AUDIT_DIR = ROOT / "TI-ULA_AUDIT_2026-12-22"
+    AUDIT_DIR = Path(__file__).resolve().parent
     out_path = AUDIT_DIR / "PROVENANCE_GRAPH.json"
 
     edges = [
