@@ -39,5 +39,13 @@
     "ec_0079904_mpay_300379462022": {
       "note": "MPay 00 0551 7998 4819 (04.12.2026, 390,00 MDL), ref Supliment v2 Drive ID 1FnMZ6ySRYi9L57aRuPH0FXwX2f2aPxcQ"
     }
+  },
+  "v4_unified_pdf": {
+    "file": "Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf",
+    "pages": 24,
+    "bytes": 10488936,
+    "sha256": "1511390685e4a123194beb2237ed89340e26a35d8e38d26b89dc6df7322a0ab8",
+    "url": "https://arhiv1973b.github.io/apostille-archive-english/case-3-3192-2026/Dosar_3-3192-2026_Complet_Holban_Pruteanu_RO_RU_v4.pdf",
+    "built_by": "local pypdf 6.14.2 (GH Actions blocked by billing)"
   }
 }
